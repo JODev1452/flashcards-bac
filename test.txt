@@ -1,0 +1,3 @@
+La mitose : division cellulaire conforme produisant deux cellules filles identiques.
+Le logarithme népérien : fonction réciproque de la fonction exponentielle, définie sur ]0, +infini[.
+L'effet photoélectrique : émission d'électrons par un matériau soumis à un rayonnement lumineux.
